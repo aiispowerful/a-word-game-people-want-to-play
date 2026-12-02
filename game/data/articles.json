@@ -1,0 +1,208 @@
+[
+  {
+    "id": "harbor-fog",
+    "section": "MARITIME",
+    "headline": "FOG SLOWS NIGHT FERRIES AT NORTH PIER",
+    "byline": "By M. Halstead \u2022 Desk 4",
+    "text": "Thick harbor mist rolled past the old stone pier before dawn, slowing cargo barges and leaving early commuters waiting near the cold iron bell.",
+    "theme": "harbor",
+    "targetWords": [
+      "harbor",
+      "mist",
+      "pier",
+      "dawn",
+      "cargo",
+      "cold",
+      "bell"
+    ]
+  },
+  {
+    "id": "lantern-watch",
+    "section": "CITY DESK",
+    "headline": "OLD BRIDGE LAMPS LIT FOR WINTER MARKET",
+    "byline": "By E. Thorne \u2022 Metro",
+    "text": "Crews hung brass lanterns along the narrow river walk last evening while bakers stacked warm loaves beside bright stalls of roasted chestnuts.",
+    "theme": "lantern",
+    "targetWords": [
+      "lantern",
+      "river",
+      "walk",
+      "warm",
+      "loaves",
+      "chest",
+      "nuts"
+    ]
+  },
+  {
+    "id": "compass-fair",
+    "section": "SCIENCE",
+    "headline": "CLOCKMAKERS TEST POCKET COMPASS DIALS",
+    "byline": "By R. Lindqvist \u2022 Lab",
+    "text": "Watchmakers gathered in the glass hall to test copper compass needles against steady magnets, praising crisp craft and patient handwork.",
+    "theme": "compass",
+    "targetWords": [
+      "glass",
+      "hall",
+      "compass",
+      "needle",
+      "magnet",
+      "craft",
+      "hand"
+    ]
+  },
+  {
+    "id": "violin-hall",
+    "section": "ARTS",
+    "headline": "CHAMBER PLAYERS OPEN AUTUMN CONCERT",
+    "byline": "By S. Marchetti \u2022 Stage",
+    "text": "A wooden violin sang cleanly across the quiet timber hall as snow tapped softly on tall arched windows behind the velvet stage curtain.",
+    "theme": "violin",
+    "targetWords": [
+      "violin",
+      "sang",
+      "quiet",
+      "hall",
+      "snow",
+      "tall",
+      "stage"
+    ]
+  },
+  {
+    "id": "thunder-ridge",
+    "section": "WEATHER",
+    "headline": "FAST SQUALL CROSSES HIGH PINE RIDGE",
+    "byline": "By D. Kowalski \u2022 Bureau",
+    "text": "Sharp thunder shook the slate roof at noon while gusty winds bent young pines and swept bright maple leaves across the wet gravel road.",
+    "theme": "thunder",
+    "targetWords": [
+      "thunder",
+      "slate",
+      "roof",
+      "wind",
+      "pine",
+      "gravel",
+      "road"
+    ]
+  },
+  {
+    "id": "orchard-press",
+    "section": "HARVEST",
+    "headline": "CIDER PRESS HUMS IN VALLEY ORCHARD",
+    "byline": "By N. Bellamy \u2022 Rural",
+    "text": "Crates of tart apples lined the orchard fence at sunrise as farmers turned oak screws to press sweet amber cider into clean barrels.",
+    "theme": "orchard",
+    "targetWords": [
+      "apple",
+      "orchard",
+      "fence",
+      "sun",
+      "oak",
+      "sweet",
+      "cider"
+    ]
+  },
+  {
+    "id": "archive-vault",
+    "section": "HERITAGE",
+    "headline": "NEW MAPS FOUND IN LIBRARY ARCHIVE",
+    "byline": "By T. Okafor \u2022 City",
+    "text": "Clerks sorting dusty folios inside the stone archive found rolled ink charts of old tram lines, brass tokens, and faded ticket stubs.",
+    "theme": "archive",
+    "targetWords": [
+      "dust",
+      "stone",
+      "archive",
+      "ink",
+      "chart",
+      "old",
+      "tram",
+      "line"
+    ]
+  },
+  {
+    "id": "glacier-camp",
+    "section": "EXPEDITION",
+    "headline": "SURVEY TEAM REACHES BLUE GLACIER",
+    "byline": "By H. Lind \u2022 North",
+    "text": "Guides pitched canvas tents below the blue glacier wall, charting fresh ice cracks with steel poles before the pale sun dipped low.",
+    "theme": "glacier",
+    "targetWords": [
+      "canvas",
+      "tent",
+      "blue",
+      "glacier",
+      "ice",
+      "pole",
+      "sun",
+      "low"
+    ]
+  },
+  {
+    "id": "beacon-point",
+    "section": "COASTAL",
+    "headline": "KEEPER POLISHES HEADLAND BEACON LENS",
+    "byline": "By P. Sorensen \u2022 Coast",
+    "text": "High above foaming rocks, the keeper wiped salt spray from the beacon glass so distant trawlers could spot the narrow cove safely.",
+    "theme": "beacon",
+    "targetWords": [
+      "foam",
+      "rock",
+      "salt",
+      "beacon",
+      "glass",
+      "spot",
+      "cove"
+    ]
+  },
+  {
+    "id": "cobalt-kiln",
+    "section": "CRAFT",
+    "headline": "POTTERS UNLOAD COBALT GLAZE KILN",
+    "byline": "By A. Sato \u2022 Studio",
+    "text": "Warm brick doors opened to reveal cobalt bowls and tall stoneware mugs cooled overnight under watchful eyes and quiet applause.",
+    "theme": "cobalt",
+    "targetWords": [
+      "warm",
+      "brick",
+      "cobalt",
+      "bowl",
+      "tall",
+      "stone",
+      "mug"
+    ]
+  },
+  {
+    "id": "velvet-press",
+    "section": "PRINT",
+    "headline": "EVENING EDITION ROLLS OFF HEAVY PRESS",
+    "byline": "By J. Mercer \u2022 Press",
+    "text": "Fresh ink smelled sharp beside the velvet curtain as typesetters locked lead slugs into iron chases for the brisk evening edition.",
+    "theme": "velvet",
+    "targetWords": [
+      "fresh",
+      "ink",
+      "velvet",
+      "type",
+      "lead",
+      "iron",
+      "edition"
+    ]
+  },
+  {
+    "id": "summit-trail",
+    "section": "ALPINE",
+    "headline": "DAWN HIKERS CLEAR TIMBERLINE PASS",
+    "byline": "By K. Novak \u2022 Trail",
+    "text": "Boots crunched over crisp frost along the summit ridge where granite cairns mark the windy path down toward warm valley lodges.",
+    "theme": "summit",
+    "targetWords": [
+      "boot",
+      "crisp",
+      "frost",
+      "summit",
+      "ridge",
+      "path",
+      "warm"
+    ]
+  }
+]
