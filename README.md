@@ -92,6 +92,4 @@ MAKEFUN_OUTPUT_DIR=out node main.ts
 
 ---
 
-## License
 
-[MIT](LICENSE)
